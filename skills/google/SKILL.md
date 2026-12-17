@@ -10,7 +10,7 @@ metadata:
   category: productivity
   tags: "gmail, calendar, drive, docs, sheets, slides"
   complexity: lightweight
-  gogcli-version: "0.48.3"
+  gogcli-version: "0.49.0"
   gogcli-repository: openclaw/gogcli
 license: MIT
 ---
